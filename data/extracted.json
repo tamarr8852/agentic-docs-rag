@@ -1,0 +1,2917 @@
+{
+  "schema_version": "1.1",
+  "generated_at": "2026-12-20T14:42:18.743481",
+  "sources": [
+    {
+      "tool": "kiro",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/streeng_kiro/product.md",
+      "last_modified": "2026-12-20T13:04:05.822193"
+    },
+    {
+      "tool": "kiro",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/streeng_kiro/structure.md",
+      "last_modified": "2026-12-20T13:04:20.674149"
+    },
+    {
+      "tool": "kiro",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/streeng_kiro/tech.md",
+      "last_modified": "2026-12-20T13:04:25.801920"
+    },
+    {
+      "tool": "claude_code",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/libary_app/.claude/rules/database.md",
+      "last_modified": "2026-12-20T13:01:20.202435"
+    },
+    {
+      "tool": "claude_code",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/libary_app/.claude/rules/decisions-log.md",
+      "last_modified": "2026-12-20T13:01:33.794442"
+    },
+    {
+      "tool": "claude_code",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/libary_app/.claude/rules/sensitive-components.md",
+      "last_modified": "2026-12-20T13:01:20.174403"
+    },
+    {
+      "tool": "claude_code",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/libary_app/.claude/rules/ui-and-design.md",
+      "last_modified": "2026-12-20T13:01:20.192164"
+    },
+    {
+      "tool": "claude_code",
+      "file": "/Users/tamar/studies/שנה ב׳/AI developer/project 2/libary_app/CLAUDE.md",
+      "last_modified": "2026-12-20T13:01:50.691198"
+    }
+  ],
+  "items": {
+    "decisions": [
+      {
+        "title": "AI-Generated Item Attributes",
+        "summary": "Use AI to generate unique item names, descriptions, damage values, and quirks.",
+        "tags": [
+          "design",
+          "ai"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-001",
+        "source": {
+          "tool": "kiro",
+          "file": "product.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:04:05.822193"
+      },
+      {
+        "title": "Dynamic Crafting System",
+        "summary": "Implement a crafting system powered by AI that allows transforming, combining, and improving items.",
+        "tags": [
+          "design",
+          "ai"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-002",
+        "source": {
+          "tool": "kiro",
+          "file": "product.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:04:05.822193"
+      },
+      {
+        "title": "AI-Driven Item Appraisal",
+        "summary": "Develop an AI-driven system for valuing crafted items.",
+        "tags": [
+          "design",
+          "ai"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-003",
+        "source": {
+          "tool": "kiro",
+          "file": "product.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:04:05.822193"
+      },
+      {
+        "title": "Real-time Multiplayer Architecture",
+        "summary": "Use WebSocket-based client-server architecture for responsive multiplayer gameplay.",
+        "tags": [
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-004",
+        "source": {
+          "tool": "kiro",
+          "file": "product.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:04:05.822193"
+      },
+      {
+        "title": "Use of AWS Bedrock Models",
+        "summary": "AWS Bedrock models (Nova Pro, Claude Sonnet 3.7/4) are used for item generation, crafting logic, item appraisal, and image generation.",
+        "tags": [
+          "ai",
+          "aws",
+          "game mechanics"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-005",
+        "source": {
+          "tool": "kiro",
+          "file": "product.md",
+          "anchor": "/Product Overview/"
+        },
+        "observed_at": "2026-12-20T13:04:05.822193"
+      },
+      {
+        "title": "Frontend Framework",
+        "summary": "Use Vue.js for the frontend application",
+        "tags": [
+          "ui",
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-006",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Server Technology",
+        "summary": "Use Bun for the WebSocket server",
+        "tags": [
+          "server",
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-007",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Image Generation Service",
+        "summary": "Implement a separate service for AI image generation",
+        "tags": [
+          "ai",
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-008",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "System-based Frontend Architecture",
+        "summary": "The frontend uses a system-based architecture where independent systems communicate via events.",
+        "tags": [
+          "architecture",
+          "frontend"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-009",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Socket System Implementation",
+        "summary": "A Socket System is used to manage WebSocket communication.",
+        "tags": [
+          "architecture",
+          "communication"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-010",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Physics System Implementation",
+        "summary": "A Physics System handles collision detection and movement.",
+        "tags": [
+          "architecture",
+          "gameplay"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-011",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Game Object System Implementation",
+        "summary": "A Game Object System tracks on-screen objects.",
+        "tags": [
+          "architecture",
+          "gameplay"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-012",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Item/Inventory Systems Implementation",
+        "summary": "Item/Inventory Systems manage game items and storage.",
+        "tags": [
+          "architecture",
+          "gameplay"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-013",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "WebSocket Message Naming",
+        "summary": "WebSocket messages follow consistent kebab-case naming patterns",
+        "tags": [
+          "communication",
+          "naming"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-014",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Server Handler Organization",
+        "summary": "Server handlers are organized by message type",
+        "tags": [
+          "server",
+          "organization"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-015",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Frontend State Management",
+        "summary": "Event-driven frontend updates maintain reactive state",
+        "tags": [
+          "frontend",
+          "state"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-016",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Service-specific IaC directories",
+        "summary": "Each service has its own `iac/` directory containing CloudFormation YAML templates, deployment scripts, and environment-specific configurations.",
+        "tags": [
+          "infrastructure",
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-017",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Server Test Location",
+        "summary": "Server tests are placed in `__tests__/` directories alongside source code.",
+        "tags": [
+          "testing",
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-018",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Client Test Framework",
+        "summary": "Client tests use Vitest with Vue Test Utils.",
+        "tags": [
+          "testing",
+          "client"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-019",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Test Configuration",
+        "summary": "Test configuration is stored in respective package.json files.",
+        "tags": [
+          "testing",
+          "configuration"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-020",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/Key Architectural Patterns/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "File Naming - kebab-case",
+        "summary": "Use kebab-case for file names, component names, and message types",
+        "tags": [
+          "naming",
+          "conventions"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-021",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "File Naming - camelCase",
+        "summary": "Use camelCase for JavaScript/TypeScript variables and functions",
+        "tags": [
+          "naming",
+          "conventions"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-022",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "File Naming - PascalCase",
+        "summary": "Use PascalCase for Vue components and TypeScript interfaces",
+        "tags": [
+          "naming",
+          "conventions"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-023",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "File Extensions",
+        "summary": "Prefer .ts for TypeScript files, use .js for legacy word lists",
+        "tags": [
+          "file extensions"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-024",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "anchor": "/Project Structure/"
+        },
+        "observed_at": "2026-12-20T13:04:20.674149"
+      },
+      {
+        "title": "Bun as Primary JavaScript Runtime",
+        "summary": "Bun is chosen as the primary JavaScript runtime for both client and server development.",
+        "tags": [
+          "runtime",
+          "javascript"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-025",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Docker/Podman for Containerization",
+        "summary": "Docker/Podman is used for containerized development environment with compose orchestration.",
+        "tags": [
+          "containerization",
+          "development"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-026",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "TypeScript for Type Safety",
+        "summary": "TypeScript is used throughout the codebase for type safety.",
+        "tags": [
+          "language",
+          "type safety"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-027",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Vue.js 3",
+        "summary": "Use Vue.js 3 as the component-based UI framework with Composition API",
+        "tags": [
+          "ui",
+          "framework"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-028",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Pinia",
+        "summary": "Use Pinia for state management of reactive game state",
+        "tags": [
+          "state management"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-029",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Vite",
+        "summary": "Use Vite as the build tool and development server",
+        "tags": [
+          "build tool"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-030",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Vue Router",
+        "summary": "Use Vue Router for client-side routing",
+        "tags": [
+          "routing"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-031",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Vitest",
+        "summary": "Use Vitest as the unit testing framework",
+        "tags": [
+          "testing"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-032",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Bun WebSocket Server",
+        "summary": "Use Bun WebSocket Server for real-time bidirectional communication",
+        "tags": [
+          "backend",
+          "communication"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-033",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "AWS SDK",
+        "summary": "Integrate with AWS services using AWS SDK",
+        "tags": [
+          "backend",
+          "cloud"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-034",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Sharp",
+        "summary": "Use Sharp for image processing",
+        "tags": [
+          "backend",
+          "image processing"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-035",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Redis",
+        "summary": "Use Redis for caching and session management",
+        "tags": [
+          "backend",
+          "caching"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-036",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Amazon Bedrock AI Models",
+        "summary": "Use Nova Pro, Claude Sonnet 3.7/4, Nova Canvas, and Titan Text Embeddings v2 for AI model integration.",
+        "tags": [
+          "ai",
+          "integration"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-037",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "DynamoDB for Game State",
+        "summary": "Use DynamoDB for game state and inventory persistence.",
+        "tags": [
+          "db",
+          "persistence"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-038",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Amazon Cognito for Auth",
+        "summary": "Use Amazon Cognito for user authentication and authorization.",
+        "tags": [
+          "auth",
+          "security"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-039",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "S3 + CloudFront for Assets",
+        "summary": "Use S3 and CloudFront for asset storage and content delivery.",
+        "tags": [
+          "storage",
+          "cdn"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-040",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "MemoryDB for Image Matching",
+        "summary": "Use MemoryDB as the vector database for image matching.",
+        "tags": [
+          "db",
+          "vector"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-041",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "ESLint Configuration",
+        "summary": "Use ESLint with Vue and TypeScript configurations for linting.",
+        "tags": [
+          "code quality",
+          "linting"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-042",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Prettier for Code Formatting",
+        "summary": "Use Prettier for code formatting.",
+        "tags": [
+          "code quality",
+          "formatting"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-043",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "TypeScript Strict Type Checking",
+        "summary": "Enable strict type checking in TypeScript.",
+        "tags": [
+          "code quality",
+          "type checking"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-044",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "Vitest for Unit Testing",
+        "summary": "Use Vitest for unit testing with coverage reporting.",
+        "tags": [
+          "code quality",
+          "testing"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-045",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "anchor": "/Technology Stack/"
+        },
+        "observed_at": "2026-12-20T13:04:25.801920"
+      },
+      {
+        "title": "DB Structure",
+        "summary": "The database consists of three tables: books, members, and loans, with loans linking books to members.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-046",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "DB Structure for Books Table",
+        "summary": "The books table will have fields for id, title, author, isbn, category, published_year, total_copies, is_active, and created_at.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-047",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "No address field in members table",
+        "summary": "The decision was made to exclude an address field from the members table.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-048",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "Loan Table Structure",
+        "summary": "The `loans` table has columns `id`, `book_id`, `member_id`, `loan_date`, `due_date`, and `return_date` with specified types and constraints.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-049",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "Indexes on Loan Table",
+        "summary": "Indexes `idx_loans_book` and `idx_loans_member` are created on `book_id` and `member_id` respectively.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-050",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "No Fine Column",
+        "summary": "There is no `fine` column in the `loans` table; fines are calculated at display time.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-051",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "חישוב עותקים זמינים",
+        "summary": "עותקים זמינים מחושבים בשאילתה ולא נשמרים בטבלה",
+        "tags": [
+          "db",
+          "logic"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-052",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "ברירת מחדל תקופת השאלה",
+        "summary": "תקופת השאלה ברירת מחדל היא 14 יום",
+        "tags": [
+          "db",
+          "rules"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-053",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "אכיפת מפתחות זרים ב-SQLite",
+        "summary": "`PRAGMA foreign_keys = ON` מופעל בכל חיבור",
+        "tags": [
+          "db",
+          "sqlite"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-054",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "מחיקה רכה",
+        "summary": "ספרים וחברים לא נמחקים מה-DB, אלא מעדכנים `is_active = 0`",
+        "tags": [
+          "db",
+          "soft-delete"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-055",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "אחסון כתובות מייל",
+        "summary": "כתובות מייל נשמרות באותיות קטנות",
+        "tags": [
+          "db",
+          "normalization"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-056",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "אחסון תאריכים",
+        "summary": "תאריכים נשמרים כטקסט בפורמט ISO",
+        "tags": [
+          "db",
+          "date-format"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-057",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "יצירת DB אוטומטית",
+        "summary": "ה-DB נוצר אוטומטית בהרצה הראשונה אם לא קיים",
+        "tags": [
+          "db",
+          "initialization"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-058",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "title": "Tech Stack",
+        "summary": "Use Python, Flask, and SQLite for the project",
+        "tags": [
+          "tech",
+          "database"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-059",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Database Access",
+        "summary": "Use sqlite3 directly without an ORM",
+        "tags": [
+          "database"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-060",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Python Version",
+        "summary": "Ensure compatibility with Python 3.9",
+        "tags": [
+          "tech"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-061",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Database Tables",
+        "summary": "Create three tables: books, members, loans",
+        "tags": [
+          "database"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-062",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Book Copies",
+        "summary": "Store total_copies in the books table instead of individual rows",
+        "tags": [
+          "database"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-063",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Interface Language (Superseded)",
+        "summary": "Support Hebrew interface only",
+        "tags": [
+          "ui",
+          "language"
+        ],
+        "date": "2026-12-20",
+        "status": "superseded",
+        "id": "dec-064",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Interface Language",
+        "summary": "Support bilingual interface (Hebrew and English)",
+        "tags": [
+          "ui",
+          "language"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-065",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "User Authentication",
+        "summary": "Exclude user login in the initial version",
+        "tags": [
+          "feature"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-066",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Loan Period",
+        "summary": "Set default loan period to 14 days",
+        "tags": [
+          "feature"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-067",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Decision Logging",
+        "summary": "Document all decisions in the decision log",
+        "tags": [
+          "process"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-068",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Application Structure",
+        "summary": "Use a single app.py file without Blueprints or application factory",
+        "tags": [
+          "architecture"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-069",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Database Initialization",
+        "summary": "Automatically create the database if the file doesn't exist",
+        "tags": [
+          "database"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-070",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Deletion Policy (Superseded)",
+        "summary": "Delete related loans when deleting a book or member",
+        "tags": [
+          "feature"
+        ],
+        "date": "2026-12-20",
+        "status": "superseded",
+        "id": "dec-071",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Soft Delete",
+        "summary": "Implement soft delete with an is_active column for books and members",
+        "tags": [
+          "feature",
+          "database"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-072",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Translation System",
+        "summary": "Use a simple translation dictionary and t() function without Flask-Babel",
+        "tags": [
+          "ui",
+          "language"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-073",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Default Language",
+        "summary": "Set Hebrew as the default language stored in session",
+        "tags": [
+          "ui",
+          "language"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-074",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Date Format",
+        "summary": "Display dates in ISO format (YYYY-MM-DD) in both languages",
+        "tags": [
+          "ui"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-075",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Late Fee",
+        "summary": "Set late fee to 1 ILS per day with a cap of 30 ILS per loan",
+        "tags": [
+          "feature"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-076",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Main Color (Superseded)",
+        "summary": "Use #2f6b4f as the main color",
+        "tags": [
+          "ui",
+          "design"
+        ],
+        "date": "2026-12-20",
+        "status": "superseded",
+        "id": "dec-077",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Main Color",
+        "summary": "Use #2E7D32 as the main color with specified shades",
+        "tags": [
+          "ui",
+          "design"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-078",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "Members Table",
+        "summary": "Include phone but exclude address in the members table",
+        "tags": [
+          "database"
+        ],
+        "date": "2026-12-20",
+        "status": "active",
+        "id": "dec-079",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "title": "חישוב קנסות",
+        "summary": "הקנס מחושב בזמן התצוגה ולא נשמר ב-DB",
+        "tags": [
+          "db",
+          "fines"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-080",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "title": "פורמט תצוגה של קנסות",
+        "summary": "הקנס מוצג בפורמט '5 ₪' בעברית ו-'₪5' באנגלית, תמיד LTR",
+        "tags": [
+          "ui",
+          "fines"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-081",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "title": "גובה קנס יומי",
+        "summary": "1 ש\"ח לכל יום איחור",
+        "tags": [
+          "fines"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-082",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "title": "תקרה לקנס",
+        "summary": "תקרה של 30 ש\"ח להשאלה",
+        "tags": [
+          "fines"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-083",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "title": "סוגי השאלות לחישוב קנס",
+        "summary": "הקנס מחושב שונה להשאלה פעילה (גדל כל יום) ולהשאלה שהוחזרה (קבוע)",
+        "tags": [
+          "fines"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-084",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "title": "סוג נתון הקנס",
+        "summary": "הסכומים הם שקלים שלמים (int, לא float)",
+        "tags": [
+          "fines",
+          "data"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-085",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "title": "SECRET_KEY default value",
+        "summary": "The default SECRET_KEY 'dev' is only suitable for development environments.",
+        "tags": [
+          "security",
+          "environment"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-086",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "title": "Use only self-written CSS",
+        "summary": "All CSS must be written by the team and stored in the static folder, with no external libraries or frameworks allowed.",
+        "tags": [
+          "ui",
+          "design"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-087",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Supported Languages",
+        "summary": "The interface supports Hebrew and English, with Hebrew as the default.",
+        "tags": [
+          "ui",
+          "language"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-088",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Language Switching",
+        "summary": "Language is stored in the session and can be switched using a button in the header.",
+        "tags": [
+          "ui",
+          "language"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-089",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Text Internationalization",
+        "summary": "All interface text is handled through `t(\"key\")` and stored in `translations.py` in both languages.",
+        "tags": [
+          "ui",
+          "i18n"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-090",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Directionality",
+        "summary": "Hebrew screens are RTL, English screens are LTR, determined automatically in `base.html`.",
+        "tags": [
+          "ui",
+          "rtl",
+          "ltr"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-091",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "LTR Exceptions",
+        "summary": "Numbers, dates, and code snippets are always displayed LTR, even in RTL screens.",
+        "tags": [
+          "ui",
+          "rtl",
+          "ltr"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-092",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "User-Generated Text",
+        "summary": "User-generated text is wrapped in `<bdi>` to prevent directionality issues.",
+        "tags": [
+          "ui",
+          "rtl",
+          "ltr"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-093",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Date Format",
+        "summary": "Dates are displayed in ISO format (`YYYY-MM-DD`) in both languages.",
+        "tags": [
+          "ui",
+          "date"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-094",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Color Variables",
+        "summary": "Colors are defined as variables in `:root` at the top of `static/style.css`. Direct color codes should not be used elsewhere in the file, only variables.",
+        "tags": [
+          "ui",
+          "design",
+          "css"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-095",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Primary Color",
+        "summary": "The primary color is defined as `--primary` with the value `#2E7D32`.",
+        "tags": [
+          "ui",
+          "design",
+          "css"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-096",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Primary Dark Color",
+        "summary": "The primary dark color is defined as `--primary-dark` with the value `#1B5E20`.",
+        "tags": [
+          "ui",
+          "design",
+          "css"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-097",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Primary Light Color",
+        "summary": "The primary light color is defined as `--primary-light` with the value `#E8F5E9`.",
+        "tags": [
+          "ui",
+          "design",
+          "css"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-098",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Primary Border Color",
+        "summary": "The primary border color is defined as `--primary-border` with the value `#A5D6A7`.",
+        "tags": [
+          "ui",
+          "design",
+          "css"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-099",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Danger Color",
+        "summary": "The danger color is defined as `--danger` with the value `#b33a3a`.",
+        "tags": [
+          "ui",
+          "design",
+          "css"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-100",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Data Modification Actions",
+        "summary": "Actions that modify data (removal, recovery, return) are only performed via POST.",
+        "tags": [
+          "ui",
+          "http"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-101",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Input Validation",
+        "summary": "Input validation is done on the server side, in addition to HTML 'required' attributes. Errors are displayed as flash messages.",
+        "tags": [
+          "ui",
+          "validation"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-102",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Back Navigation",
+        "summary": "Navigation back to the 'previous page' (after language change or book recovery) is only performed to addresses within the same site.",
+        "tags": [
+          "ui",
+          "navigation"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-103",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "title": "Scope of the application",
+        "summary": "The application will manage a small community library, including books, members, loans, and fines calculation.",
+        "tags": [
+          "features",
+          "scope"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-104",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Excluded features",
+        "summary": "User authentication, permissions, fine payment, and email reminders are out of scope for now.",
+        "tags": [
+          "features",
+          "scope"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-105",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Python 3.9+",
+        "summary": "Python 3.9+ chosen as the project language, with code required to be compatible with 3.9",
+        "tags": [
+          "language"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-106",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Flask",
+        "summary": "Flask chosen as the micro-framework for its simplicity and suitability for a small application",
+        "tags": [
+          "framework"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-107",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "SQLite",
+        "summary": "SQLite chosen as the database for its file-based simplicity and built-in support in Python",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-108",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Raw sqlite3 without ORM",
+        "summary": "Direct use of sqlite3 without an ORM to maintain clarity and reduce dependencies",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-109",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Jinja2 for server-side rendering",
+        "summary": "Jinja2 chosen for server-side HTML rendering, avoiding the need for a JavaScript framework",
+        "tags": [
+          "ui"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-110",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Custom HTML + CSS",
+        "summary": "Custom HTML and CSS written for a basic, bilingual interface",
+        "tags": [
+          "ui",
+          "design"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-111",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Simple translation dictionary",
+        "summary": "A simple translation dictionary in `translations.py` chosen over Flask-Babel for two languages and minimal strings",
+        "tags": [
+          "i18n"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-112",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Single-file Flask app",
+        "summary": "The entire Flask application is contained in a single app.py file without using Blueprints.",
+        "tags": [
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-113",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "SQLite database",
+        "summary": "Use SQLite for the database, stored in instance/library.db.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-114",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Custom CSS",
+        "summary": "All styling is done with custom CSS, without external libraries.",
+        "tags": [
+          "ui",
+          "design"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-115",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Jinja2 templates",
+        "summary": "Use Jinja2 for templating with a shared base.html for common elements.",
+        "tags": [
+          "ui",
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-116",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Pure function for fines calculation",
+        "summary": "The fines calculation logic is implemented as a pure function in fines.py, without direct database access.",
+        "tags": [
+          "design",
+          "fines"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-117",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Hebrew and English translations",
+        "summary": "Support both Hebrew and English languages with a translation dictionary in translations.py.",
+        "tags": [
+          "i18n",
+          "ui"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-118",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Automatic DB Creation",
+        "summary": "The database is created automatically on the first run.",
+        "tags": [
+          "db"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-119",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Default SECRET_KEY",
+        "summary": "The default SECRET_KEY value is 'dev', suitable for development only.",
+        "tags": [
+          "security"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-120",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "שימוש ב-unittest",
+        "summary": "השימוש ב-unittest מהספרייה הסטנדרטית של Python לבדיקות האפליקציה",
+        "tags": [
+          "testing",
+          "dependencies"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-121",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/5. הרצה ובדיקות/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "title": "Use POST for data-modifying actions",
+        "summary": "Actions that modify data (removal, restoration, return) are only allowed via POST requests to prevent accidental data changes from link clicks.",
+        "tags": [
+          "security",
+          "ui",
+          "architecture"
+        ],
+        "date": null,
+        "status": "active",
+        "id": "dec-122",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      }
+    ],
+    "rules": [
+      {
+        "rule": "Any schema change requires updating the schema.sql file.",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-001",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "The 'id' field must be an INTEGER and serve as the PRIMARY KEY with AUTOINCREMENT.",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-002",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "The 'title' and 'author' fields are required (NOT NULL).",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-003",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "The 'isbn' field must be UNIQUE and is optional.",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-004",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "The 'total_copies' field must be at least 1, with a default value of 1.",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-005",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "The 'is_active' field is used for soft deletion, with 0 indicating a deleted record and defaulting to 1.",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-006",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "The 'created_at' field defaults to the current timestamp.",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-007",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "אי אפשר להשאיל ספר שאין לו עותק זמין",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-008",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "השאלה באיחור מוגדרת כ-`return_date IS NULL` ו-`due_date` קטן מתאריך היום",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-009",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "אי אפשר להסיר ספר או חבר שיש להם השאלה פעילה",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-010",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "רשומות לא פעילות לא מופיעות ברשימות הרגילות, בסטטיסטיקות ובטופס ההשאלה",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-011",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "אי אפשר להקטין את `total_copies` מתחת למספר העותקים שמושאלים כרגע",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-012",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "ISBN ומייל נשארים UNIQUE גם לרשומות לא פעילות",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-013",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "rule": "No external CSS libraries or web fonts allowed",
+        "scope": "ui",
+        "notes": "Enforced by TestNoExternalCss",
+        "id": "rule-014",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "rule": "Numbers and code always displayed LTR",
+        "scope": "ui",
+        "notes": null,
+        "id": "rule-015",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "rule": "Referrer redirection allowed only within the same site",
+        "scope": "security",
+        "notes": null,
+        "id": "rule-016",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "rule": "fines.py is a sensitive component",
+        "scope": "code",
+        "notes": "Requires tests before modifications",
+        "id": "rule-017",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "rule": "כל שינוי ב-`fines.py` מחייב עדכון או כתיבה של בדיקה ב-`tests/test_fines.py` לפני שינוי הקוד.",
+        "scope": "fines.py",
+        "notes": null,
+        "id": "rule-018",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "יש להריץ את כל הבדיקות (`python -m unittest discover -s tests -t .`) ולוודא שהן עוברות לפני ביצוע שינוי.",
+        "scope": "fines.py",
+        "notes": null,
+        "id": "rule-019",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "יש לעדכן את 'כללי הקנס' ואת יומן ההחלטות (`decisions-log.md`) לאחר כל שינוי.",
+        "scope": "fines.py",
+        "notes": null,
+        "id": "rule-020",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "הבדיקה `test_constants_match_business_rules` נכשלת בכוונה אם התעריף או התקרה משתנים. אסור 'לתקן' אותה בלי החלטה מתועדת.",
+        "scope": "tests/test_fines.py",
+        "notes": null,
+        "id": "rule-021",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "אין קנס אם ההחזרה בוצעה ביום due_date או לפניו",
+        "scope": "fines",
+        "notes": null,
+        "id": "rule-022",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "הקנס מחושב מחדש לפי הכללים העדכניים גם להשאלות ישנות",
+        "scope": "fines",
+        "notes": null,
+        "id": "rule-023",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "המערכת רק מחשבת ומציגה קנסות, ללא גבייה או מעקב תשלומים",
+        "scope": "fines",
+        "notes": null,
+        "id": "rule-024",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "בדיקות יחידה לכל כלל ולכל גבול (0, 1, 29, 30 ו-31 ימים, מעבר שנה, שנה מעוברת)",
+        "scope": "tests/test_fines.py",
+        "notes": null,
+        "id": "rule-025",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "התצוגה: סכום, תקרה, השאלה שהוחזרה ואנגלית",
+        "scope": "tests/test_app.py → TestFinesDisplay",
+        "notes": null,
+        "id": "rule-026",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "rule": "הכללים כאן **קבועים**: הם חלים על כל מסך, גם על מסכים חדשים.",
+        "scope": "ui, design",
+        "notes": null,
+        "id": "rule-027",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "No external CSS libraries or frameworks are permitted, including Bootstrap, Tailwind, Bulma, Pico, normalize.css, or any other reset or framework.",
+        "scope": "ui",
+        "notes": "This includes local copies of such files in the `static/` directory and not just CDN links.",
+        "id": "rule-028",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "All CSS must be written in `static/style.css` or additional CSS files under `static/`.",
+        "scope": "ui",
+        "notes": null,
+        "id": "rule-029",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "Templates must load CSS only via `url_for('static', ...)`.",
+        "scope": "ui",
+        "notes": null,
+        "id": "rule-030",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "No `@import` or `url()` for external resources, including web fonts like Google Fonts.",
+        "scope": "ui",
+        "notes": "Only system fonts are allowed.",
+        "id": "rule-031",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "All interface text must be handled through `t(\"key\")`.",
+        "scope": "ui",
+        "notes": "No hardcoded text allowed.",
+        "id": "rule-032",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "New translation keys must be added to `translations.py` in both languages.",
+        "scope": "i18n",
+        "notes": "Ensure variables (`{n}`, `{title}`) are consistent in both languages.",
+        "id": "rule-033",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "Use logical CSS properties (`margin-inline-start`, `text-align: start`) instead of `left` or `right`.",
+        "scope": "css",
+        "notes": null,
+        "id": "rule-034",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "Numbers, dates, and code snippets must be wrapped in `|ltr` filter or have `dir=\"ltr\"`.",
+        "scope": "ui",
+        "notes": "Ensures correct directionality in RTL screens.",
+        "id": "rule-035",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "User-generated text must be wrapped in `<bdi>` or use `|iso` filter.",
+        "scope": "ui",
+        "notes": "Prevents directionality issues in mixed-language content.",
+        "id": "rule-036",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "Color variables must be used instead of direct color codes throughout the CSS file.",
+        "scope": "ui, css",
+        "notes": null,
+        "id": "rule-037",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "When changing colors, contrast ratios must be rechecked to ensure WCAG AA compliance (minimum 4.5:1).",
+        "scope": "ui, accessibility",
+        "notes": null,
+        "id": "rule-038",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "Before removal, a confirmation request (`confirm`) must be displayed.",
+        "scope": "ui",
+        "notes": null,
+        "id": "rule-039",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "rule": "בכל פעם שמתקבלת החלטה בפרויקט (טכנולוגיה, מבנה, שינוי DB, התנהגות), יש לעדכן את התיעוד: את הקובץ הרלוונטי (הקובץ הזה או אחד מהקבצים ב-`.claude/rules/`) וגם את [יומן ההחלטות](.claude/rules/decisions-log.md).",
+        "scope": "documentation",
+        "notes": null,
+        "id": "rule-040",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Only use custom CSS, no external libraries",
+        "scope": "UI and design",
+        "notes": null,
+        "id": "rule-041",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Support Hebrew and English, RTL layout with LTR exceptions for numbers and code",
+        "scope": "UI and design",
+        "notes": null,
+        "id": "rule-042",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Use t() function for translations",
+        "scope": "UI and design",
+        "notes": null,
+        "id": "rule-043",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Follow color and accessibility guidelines",
+        "scope": "UI and design",
+        "notes": null,
+        "id": "rule-044",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "אסור להשתמש בספריות CSS חיצוניות",
+        "scope": "ui",
+        "notes": "ראו [`ui-and-design.md`](.claude/rules/ui-and-design.md)",
+        "id": "rule-045",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Use Flask 3.x",
+        "scope": "dependencies",
+        "notes": null,
+        "id": "rule-046",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Store database schema in schema.sql",
+        "scope": "db",
+        "notes": null,
+        "id": "rule-047",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Keep sensitive components like fines calculation separate",
+        "scope": "architecture",
+        "notes": "fines.py should remain a pure function without database interactions",
+        "id": "rule-048",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "rule": "Use RTL layout for Hebrew",
+        "scope": "ui",
+        "notes": "Handled in base.html",
+        "id": "rule-049",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      }
+    ],
+    "warnings": [
+      {
+        "area": "DB Schema Changes",
+        "message": "Before modifying the schema, review the operational warnings in sensitive-components.md. There are no migrations, and init-db deletes data.",
+        "severity": "high",
+        "id": "warn-001",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "area": "fines",
+        "message": "Do not modify the fine calculation logic; it is handled separately as described in `sensitive-components.md`.",
+        "severity": "high",
+        "id": "warn-002",
+        "source": {
+          "tool": "claude_code",
+          "file": "database.md",
+          "anchor": "/מבנה ה-DB/"
+        },
+        "observed_at": "2026-12-20T13:01:20.202435"
+      },
+      {
+        "area": "fines",
+        "message": "Do not modify fines.py without tests",
+        "severity": "high",
+        "id": "warn-003",
+        "source": {
+          "tool": "claude_code",
+          "file": "decisions-log.md",
+          "anchor": "/"
+        },
+        "observed_at": "2026-12-20T13:01:33.794442"
+      },
+      {
+        "area": "fines.py",
+        "message": "אסור לשנות את `fines.py` (כולל הקבועים `FINE_PER_DAY` ו-`FINE_CAP`) ואת אופן הקריאה אליו בלי בדיקות. מדובר בחישוב כספי שמוצג לחברי הספרייה, ושגיאה בו פוגעת באנשים ובאמון בספרייה.",
+        "severity": "high",
+        "id": "warn-004",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "area": "fines.py",
+        "message": "שינוי כללי חישוב קנסות דורש החלטה לגבי שמירת הקנס בזמן ההחזרה ב-DB",
+        "severity": "high",
+        "id": "warn-005",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "area": "templates/_fine.html",
+        "message": "אחראי רק לתצוגה של עמודת 'קנס'",
+        "severity": "medium",
+        "id": "warn-006",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "area": "חישוב קנסות (`fines.py`)",
+        "message": "אותה אזהרה, בראש הקובץ",
+        "severity": "medium",
+        "id": "warn-007",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/רכיב רגיש: חישוב קנסות (`fines.py`)/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "area": "Database",
+        "message": "Running `flask --app app init-db` deletes all data by executing `schema.sql` which starts with `DROP TABLE`. Do not run on a production database without backing up `instance/library.db`.",
+        "severity": "high",
+        "id": "warn-008",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "area": "Database",
+        "message": "Changes to `schema.sql` do not automatically apply to existing databases. There is no migration mechanism. When adding a column, explicitly decide to either reset (only if no data exists) or manually write `ALTER TABLE`.",
+        "severity": "high",
+        "id": "warn-009",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "area": "Security",
+        "message": "There is no authentication or authorization system. Anyone accessing the server can modify data. Only run on a local or protected network.",
+        "severity": "high",
+        "id": "warn-010",
+        "source": {
+          "tool": "claude_code",
+          "file": "sensitive-components.md",
+          "anchor": "/⚠️ אזהרות ורכיבים רגישים/"
+        },
+        "observed_at": "2026-12-20T13:01:20.174403"
+      },
+      {
+        "area": "CSS",
+        "message": "Do not use external CSS libraries, frameworks, or web fonts.",
+        "severity": "high",
+        "id": "warn-011",
+        "source": {
+          "tool": "claude_code",
+          "file": "ui-and-design.md",
+          "anchor": "/כללי UI ועיצוב/"
+        },
+        "observed_at": "2026-12-20T13:01:20.192164"
+      },
+      {
+        "area": "fines.py",
+        "message": "Do not modify without tests",
+        "severity": "medium",
+        "id": "warn-012",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "area": "fines rules",
+        "message": "Sensitive logic",
+        "severity": "medium",
+        "id": "warn-013",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "area": "init-db, migrations, SECRET_KEY",
+        "message": "Operational warnings",
+        "severity": "medium",
+        "id": "warn-014",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "area": "fines",
+        "message": "The fines component is sensitive and should be handled with care. Refer to `sensitive-components.md` for details.",
+        "severity": "medium",
+        "id": "warn-015",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "area": "fines",
+        "message": "The fines calculation component is sensitive and should not be modified without thorough testing.",
+        "severity": "high",
+        "id": "warn-016",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "area": "database",
+        "message": "Directly modifying instance/library.db is not recommended as it's managed by the application.",
+        "severity": "medium",
+        "id": "warn-017",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "area": "Database",
+        "message": "The `flask --app app init-db` command deletes all data.",
+        "severity": "high",
+        "id": "warn-018",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      },
+      {
+        "area": "DB",
+        "message": "הבדיקות יוצרות DB זמני ולא נוגעות ב-instance/library.db",
+        "severity": "high",
+        "id": "warn-019",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "anchor": "/CLAUDE.md — אפליקציה לניהול ספרייה קהילתית/5. הרצה ובדיקות/"
+        },
+        "observed_at": "2026-12-20T13:01:50.691198"
+      }
+    ]
+  }
+}
